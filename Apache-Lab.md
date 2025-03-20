@@ -1,0 +1,1 @@
+In realm join --user=adm@(domain.com) (domain) for the Domain.com it NEED to be CAP!
